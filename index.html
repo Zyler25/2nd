@@ -1,0 +1,550 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170f22">
+  <title>02:18 — Zy × Chardy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ACCESS SCREEN -->
+<section class="access-screen" id="gate">
+  <div class="access-top">
+    <span>PERSONAL ARCHIVE / 002</span>
+    <span>EST. 18.10.26</span>
+  </div>
+
+  <div class="access-content">
+    <div class="access-symbol">Z<span>×</span>C</div>
+    <p class="eyebrow">A PRIVATE LITTLE UNIVERSE</p>
+    <h1>THIS IS<br>OUR <em>space.</em></h1>
+    <p class="access-description">
+      Not everything beautiful needs to be public.
+      Some things are meant for two people only.
+    </p>
+
+    <form id="unlockForm" class="access-form">
+      <label for="secretCode">ENTER OUR CODE</label>
+      <div class="code-input">
+        <input id="secretCode" type="password" maxlength="4"
+          placeholder="••••" inputmode="numeric" required>
+        <button type="submit">ENTER <span>↗</span></button>
+      </div>
+      <p id="gateMessage">A date we'll never forget.</p>
+    </form>
+  </div>
+
+  <div class="access-bottom">
+    <span>ZY + CHARDY</span>
+    <span>ONLY WE KNOW.</span>
+  </div>
+</section>
+
+<!-- MAIN WEBSITE -->
+<div class="site is-hidden" id="site">
+
+  <header class="topbar">
+    <a class="brand" href="#home">02<span>:</span>18</a>
+
+    <nav>
+      <a href="#story">STORY</a>
+      <a href="#memories">MEMORIES</a>
+      <a href="#soundtrack">SOUNDTRACK</a>
+      <a href="#play">PLAY</a>
+      <a href="#future">FUTURE</a>
+    </nav>
+
+    <button id="musicToggle" class="music-toggle">
+      <span class="music-bars"><i></i><i></i><i></i><i></i></span>
+      <span id="musicLabel">SOUND OFF</span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-background-text">TOGETHER</div>
+
+      <div class="hero-content">
+        <div class="hero-overline">
+          <span class="status-dot"></span>
+          TWO MONTHS OF US
+          <span class="hero-line"></span>
+          <span>VOL. 002</span>
+        </div>
+
+        <h1>
+          TWO MONTHS<br>
+          <span>INTO</span> <em>forever.</em>
+        </h1>
+
+        <p class="hero-description">
+          A little universe made out of ordinary days,
+          unexpected moments, familiar songs, and two people
+          writing a story of their own.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#story" class="primary-button">EXPLORE OUR WORLD <span>↗</span></a>
+          <span class="hero-date">18 OCT — 18 DEC 2026</span>
+        </div>
+
+        <div class="hero-bottom-info">
+          <div><span>THE PEOPLE</span><b>ZY × CHARDY</b></div>
+          <div><span>THE MILESTONE</span><b>MONTH 02 / 12</b></div>
+          <div><span>THE STATUS</span><b>STILL UNFOLDING ✳</b></div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="hero-photo-frame">
+          <img src="2.jpeg"
+               alt="Zy and Chardy">
+          <div class="photo-overlay"></div>
+          <span class="photo-label">OUR FRAME / 002</span>
+        </div>
+
+        <div class="floating-circle circle-one">02</div>
+        <div class="floating-circle circle-two">✳</div>
+        <div class="floating-note">
+          <span>COORDINATES</span>
+          <strong>YOU + ME</strong>
+          <small>MY FAVORITE PLACE.</small>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>SCROLL TO EXPLORE</span>
+        <i></i>
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro-section">
+      <div class="intro-number">001 — A QUICK REMINDER</div>
+      <div class="intro-content">
+        <p>TO THE ONE WHO MAKES ORDINARY DAYS</p>
+        <h2>Feel a little more<br><em>extraordinary.</em></h2>
+        <div class="intro-bottom">
+          <span>THIS ISN'T A PERFECT STORY.</span>
+          <span>IT'S OUR STORY.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story-section section-padding" id="story">
+      <div class="section-topline">
+        <span>002 / THE BEGINNING</span>
+        <span>OUR TIMELINE</span>
+      </div>
+
+      <div class="section-title-row">
+        <h2>How we got<br><em>here.</em></h2>
+        <p>
+          Six little chapters. Countless moments.
+          And a story that is still being written.
+        </p>
+      </div>
+
+      <div class="story-list">
+
+        <article class="story-item">
+          <div class="story-index">01</div>
+          <div class="story-date">09 <small>OCT 2026</small></div>
+          <div class="story-details">
+            <span>THE FIRST ENCOUNTER</span>
+            <h3>A random October night.</h3>
+            <p>We met without knowing how much space we'd eventually take up in each other's days. At sa inuman pa talaga tayo una magkikita.</p>
+          </div>
+          <div class="story-symbol">✳</div>
+        </article>
+
+        <article class="story-item">
+          <div class="story-index">02</div>
+          <div class="story-date">10 <small>OCT 2026</small></div>
+          <div class="story-details">
+            <span>THE CONCERT</span>
+            <h3>Maki and The Juans.</h3>
+            <p>We met again and ended up going to a concert together. Sobrang memorable nung moment na kumakanta si Maki habang magkatabi tayo. Little did I know, may feelings ka na pala sa akin that time. Hahaha.</p>
+          </div>
+          <div class="story-symbol">♫</div>
+        </article>
+
+        <article class="story-item">
+          <div class="story-index">03</div>
+          <div class="story-date">18 <small>OCT 2026</small></div>
+          <div class="story-details">
+            <span>THE OFFICIAL START</span>
+            <h3>And then there were us.</h3>
+            <p>After nung inuman sa bahay niyo, hindi ko in-expect na ikaw mismo yung magsasabi na tayo na. Hanggang ngayon, memorable pa rin sa akin yung moment na 'yon.</p>
+          </div>
+          <div class="story-symbol">♡</div>
+        </article>
+
+        <article class="story-item">
+          <div class="story-index">04</div>
+          <div class="story-date">25 <small>OCT 2026</small></div>
+          <div class="story-details">
+            <span>THE FIRST WEEK</span>
+            <h3>Double celebration.</h3>
+            <p>Our first week together happened during my birthday week. Ang dami na agad nating napagdaanan, happy moments and difficult ones. But it became part of our story.</p>
+          </div>
+          <div class="story-symbol">✦</div>
+        </article>
+
+        <article class="story-item">
+          <div class="story-index">05</div>
+          <div class="story-date">18 <small>NOV 2026</small></div>
+          <div class="story-details">
+            <span>THE FIRST MILESTONE</span>
+            <h3>One month down.</h3>
+            <p>Our first monthsary. One month of learning each other and collecting memories.</p>
+          </div>
+          <div class="story-symbol">01</div>
+        </article>
+
+        <article class="story-item current">
+          <div class="story-index">06</div>
+          <div class="story-date">18 <small>DEC 2026</small></div>
+          <div class="story-details">
+            <span>THE CURRENT CHAPTER</span>
+            <h3>Two months. Still choosing us.</h3>
+            <p>Here we are. Two months later, with more stories to tell and more memories waiting to happen.</p>
+          </div>
+          <div class="story-symbol">02</div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- MEMORY WALL -->
+    <section class="memory-section section-padding" id="memories">
+      <div class="section-topline">
+        <span>003 / THE MEMORY BANK</span>
+        <span>CLICK TO EXPAND</span>
+      </div>
+
+      <div class="memory-heading">
+        <div>
+          <p class="eyebrow">A COLLECTION OF US</p>
+          <h2>Proof that<br><em>we were here.</em></h2>
+        </div>
+        <p>Not just pictures. Little pieces of time that we'll always get to revisit.</p>
+      </div>
+
+      <div class="memory-wall">
+        <button class="memory-card memory-large" data-image="d6c2cf91-8c0a-4f5f-bd6f-e0f9e0f7066f.jpeg">
+          <img src="1.jpeg" alt="Memory one">
+          <span>FRAME 001</span>
+        </button>
+
+        <button class="memory-card memory-small" data-image="365795be-9c6f-4d5e-875d-32a3040551a1.jpeg">
+          <img src="2.jpeg" alt="Memory two">
+          <span>FRAME 002</span>
+        </button>
+
+        <button class="memory-card memory-tall" data-image="6e7ec18a-3bc6-40c0-9279-3f3509a4dcc7 (1).jpeg">
+          <img src="3.jpeg" alt="Memory three">
+          <span>FRAME 003</span>
+        </button>
+
+        <button class="memory-card memory-wide" data-image="a14f84a1-9850-4353-a36c-20800d6fe366.jpeg">
+          <img src="4.jpeg" alt="Memory four">
+          <span>FRAME 004</span>
+        </button>
+
+        <button class="memory-card memory-small" data-image="b1edbb3e-ac25-47e9-9a2c-9b3f5ed4ce7e.jpeg">
+          <img src="5.jpeg" alt="Memory five">
+          <span>FRAME 005</span>
+        </button>
+
+        <button class="memory-card memory-medium" data-image="d81b95f2-1087-4e37-85ff-a20469906b22.jpeg">
+          <img src="6.jpeg" alt="Memory six">
+          <span>FRAME 006</span>
+        </button>
+
+        <button class="memory-card memory-medium" data-image="3680390e-eb1c-425d-b44a-dd35c7c71138.jpeg">
+          <img src="7.jpeg" alt="Memory seven">
+          <span>FRAME 007</span>
+        </button>
+
+        <button class="memory-card memory-wide" data-image="a97b70d4-3010-4c66-bf4d-83f08d1ed2af.jpeg">
+          <img src="8.jpeg" alt="Memory eight">
+          <span>FRAME 008</span>
+        </button>
+
+        <div class="memory-message">
+          <span>THE BEST PART?</span>
+          <strong>WE'RE NOT<br>DONE YET.</strong>
+          <i>✳</i>
+        </div>
+      </div>
+    </section>
+
+    
+<!-- SOUNDTRACK -->
+<section class="soundtrack-section section-padding" id="soundtrack">
+  <div class="section-topline">
+    <span>004 / THE SOUNDTRACK</span>
+    <span>SONGS THAT FEEL LIKE US</span>
+  </div>
+
+  <div class="soundtrack-heading">
+    <p class="eyebrow">PRESS PLAY ON A MEMORY</p>
+    <h2>Our story,<br><em>in three tracks.</em></h2>
+  </div>
+
+  <div class="record-player">
+    <div class="record-visual">
+      <div class="record-disc" id="recordDisc">
+        <div class="record-center">Z<span>×</span>C</div>
+      </div>
+      <div class="record-caption">SIDE A — OUR SOUNDTRACK</div>
+    </div>
+
+    <div class="track-list">
+      <button class="track" type="button" data-song="0">
+        <span class="track-number">01</span>
+        <span class="track-play">▶</span>
+        <span class="track-info"><b>DILAW</b><small>MAKI</small></span>
+        <span class="track-type">PLAY ↗</span>
+      </button>
+
+      <button class="track" type="button" data-song="1">
+        <span class="track-number">02</span>
+        <span class="track-play">▶</span>
+        <span class="track-info"><b>NGITI</b><small>THE JUANS</small></span>
+        <span class="track-type">PLAY ↗</span>
+      </button>
+
+      <button class="track" type="button" data-song="2">
+        <span class="track-number">03</span>
+        <span class="track-play">▶</span>
+        <span class="track-info"><b>AKO NA LANG</b><small>THE JUANS</small></span>
+        <span class="track-type">PLAY ↗</span>
+      </button>
+
+      <p class="track-footnote">THREE TRACKS. ONE SHARED PLAYLIST.</p>
+    </div>
+  </div>
+
+  <div class="music-player">
+    <div class="music-player-info">
+      <span>NOW PLAYING</span>
+      <h3 id="nowPlaying">Choose a song</h3>
+      <p id="nowArtist">ZY × CHARDY PLAYLIST</p>
+    </div>
+
+    <div class="music-controls">
+      <button type="button" id="previousSong">|◀</button>
+      <button type="button" id="playPause">▶</button>
+      <button type="button" id="nextSong">▶|</button>
+    </div>
+
+    <div class="music-progress">
+      <span id="currentTime">0:00</span>
+      <input type="range" id="musicProgress" min="0" max="100" value="0">
+      <span id="duration">0:00</span>
+    </div>
+
+    <p id="playerMessage">Select a song to start listening.</p>
+  </div>
+</section>
+
+
+    <!-- QUIZ -->
+    <section class="play-section section-padding" id="play">
+      <div class="section-topline">
+        <span>005 / INTERACTIVE ZONE</span>
+        <span>THE COUPLE TEST</span>
+      </div>
+
+      <div class="play-heading">
+        <p class="eyebrow">NO CHEATING ALLOWED</p>
+        <h2>How well do<br><em>you know us?</em></h2>
+      </div>
+
+      <div class="quiz-card">
+        <div class="quiz-meta">
+          <span id="quizProgress">QUESTION 01 / 05</span>
+          <span>ZY × CHARDY</span>
+        </div>
+
+        <div class="quiz-progress">
+          <span id="quizBar"></span>
+        </div>
+
+        <h3 id="quizQuestion">Where did we first meet?</h3>
+        <div class="quiz-options" id="quizOptions"></div>
+
+        <div class="quiz-footer">
+          <p id="quizFeedback">Choose your answer.</p>
+          <button id="quizNext" disabled>NEXT →</button>
+        </div>
+
+        <div class="quiz-result is-hidden" id="quizResult">
+          <p class="eyebrow">YOUR FINAL SCORE</p>
+          <strong id="quizScore">0 / 5</strong>
+          <p id="quizVerdict"></p>
+          <button id="quizAgain">PLAY AGAIN ↻</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MESSAGE VAULT -->
+    <section class="vault-section section-padding" id="vault">
+      <div class="section-topline">
+        <span>006 / MESSAGE VAULT</span>
+        <span>PRIVATE NOTES FOR YOU</span>
+      </div>
+
+      <div class="vault-heading">
+        <p class="eyebrow">CHOOSE A MESSAGE</p>
+        <h2>For whatever<br><em>day you're having.</em></h2>
+      </div>
+
+      <div class="vault-grid">
+        <button class="vault-card" data-title="LOW BATTERY" data-message="
+
+Alam kong cliché na, baby, pero I hope you never get tired of hearing this from me. Hindi mo kailangang maging okay palagi, and you don't have to pretend na kaya mo lahat just because people are used to seeing you as someone who can handle things. I know there are days when you're physically tired, mentally drained, or simply not in the mood to do anything, and I want you to know na okay lang 'yon. You don't always have to explain what you're feeling, and you don't have to find the right words just to make me understand that you're not okay.
+
+Kapag pagod ka na, magpahinga ka muna, ha? Don't pressure yourself too much. Hindi mo kailangang habulin lahat ng bagay in one day, and you don't have to figure everything out tonight. Take your time, baby. One step at a time lang. I hope you give yourself the same patience and understanding that you so willingly give to other people. Please don't feel guilty for taking a break or for choosing yourself sometimes. Resting doesn't mean you're falling behind, and having a difficult day doesn't mean you're failing.
+
+I may not always know exactly what's going on inside your head, and I know there are things you might prefer to keep to yourself, but I hope you never feel like you have to go through everything alone. You can talk to me, rant to me, or even stay quiet with me. You don't have to be cheerful around me all the time. You can be tired, emotional, frustrated, or anything in between. I don't expect you to show up as the happiest version of yourself every single day. I just want you to feel that you can be yourself with me, even on your lowest days.
+
+And baby, I'm genuinely proud of you. Not only because of the things you've accomplished or the goals you're working hard for, but also because of all the little things you do that you probably don't even recognize. I'm proud of you for trying, for showing up, and for continuing even when things aren't easy. Even on days when you feel like you're not doing enough, I hope you remember that your worth has never been measured by how much you accomplish in a day. You are more than your achievements, your responsibilities, and the expectations you put on yourself.
+
+So please, be gentle with yourself, okay? Don't be too hard on the person who's been trying so hard all this time. And whenever you have those days when you can't find a reason to be proud of yourself, let me remind you that I am. You don't have to figure everything out right away. For now, breathe, rest, and take care of yourself. I hope you never forget that you deserve love and care, especially on the days when you feel like you deserve them the least. I love you, baby. Always rooting for you.">
+          <span>01 / WHEN YOU'RE TIRED</span>
+          <b>LOW<br>BATTERY.</b>
+          <i>OPEN NOTE ↗</i>
+        </button>
+
+        <button class="vault-card" data-title="THROWBACK" data-message="Alam mo, baby, naaalala mo pa ba 'yung concert night natin? The songs, the crowd, the lights, and of course, us standing beside each other, enjoying every moment. I remember how we sang along, laughed, and simply enjoyed the night without thinking too much about anything else. Maybe it seemed like an ordinary night back then, just another memory we would eventually look back on, but I didn't know it would become one of the moments I'd want to keep remembering.
+
+Funny how that works, no? Sometimes, we don't realize how special a moment is until it becomes a memory. Hindi naman kailangan laging grand or perfectly planned ang isang experience para maging memorable. Sometimes, it's simply about who you're with, the little things that happen, and how those moments make you feel. And I'm glad I got to experience that night with you.
+
+If I could go back to that night, I would. Not necessarily to change anything, but just to experience it all over again. To hear those songs, see those lights, feel the same excitement, and have you right there beside me. I hope we get to make more memories like that, baby. More concerts, more spontaneous plans, more random adventures, and more ordinary days that we'll eventually look back on with the biggest smiles.
+
+Because at the end of the day, it's not always about where we go or what we do. Sometimes, it's about having you there to make an ordinary moment feel a little more special.">
+          <span>02 / WHEN YOU MISS US</span>
+          <b>THROW<br>BACK.</b>
+          <i>OPEN NOTE ↗</i>
+        </button>
+
+        <button class="vault-card" data-title="RESET" data-message="Alam kong may mga araw talagang hindi umaayon sa plano natin, baby. There are days when everything feels heavy, and no matter how hard you try, things just don't seem to work out. But please don't let one difficult day make you doubt yourself or forget how far you've come. Hindi ibig sabihin na dahil nahirapan ka ngayon, you're doing something wrong. Sometimes, we just have bad days, and that's okay.
+
+For now, take a deep breath, kumain ka muna, drink some water, and get some rest. You don't have to figure everything out tonight. Whatever happened today, let yourself have a fresh start tomorrow. And if things still don't go as planned, be patient with yourself. You don't have to get everything right all the time. I'm proud of you for trying, baby, and I'll always be rooting for you.">
+          <span>03 / AFTER A ROUGH DAY</span>
+          <b>RESET<br>MODE.</b>
+          <i>OPEN NOTE ↗</i>
+        </button>
+
+        <button class="vault-card" data-title="JUST BECAUSE" data-message="Walang special occasion or dramatic reason, baby. I just want to remind you how much I appreciate having you in my life. Thank you for the little things you do, even those you probably don't realize I notice. I appreciate your efforts, your time, your presence, and the way you make even the simplest moments feel special. Hindi man natin laging napapansin, we're slowly creating memories that I know I'll look back on someday with a smile.
+
+I'm grateful for the days we get along, the random laughs, the conversations, and even the little moments that make our relationship uniquely ours. I know we're still learning about each other, and we won't always get everything right, but I'm happy that we get to experience this together. I don't need every day to be perfect to appreciate what we have. Sometimes, simply having you around is already more than enough reason to be thankful.
+
+So, happy second monthsary, baby! Here's to more memories, more laughter, more discoveries, and more ordinary days together. I hope you never doubt how much you are appreciated and loved.">
+          <span>04 / JUST BECAUSE</span>
+          <b>JUST<br>BECAUSE.</b>
+          <i>OPEN NOTE ↗</i>
+        </button>
+      </div>
+
+      <div class="vault-reveal is-hidden" id="messageReveal">
+        <button id="closeMessage" aria-label="Close">×</button>
+        <span id="messageTitle">MESSAGE UNLOCKED</span>
+        <p id="revealedMessage"></p>
+        <small>— ZY</small>
+      </div>
+    </section>
+
+    <!-- NEXT CHAPTER -->
+    <section class="future-section section-padding" id="future">
+      <div class="section-topline">
+        <span>007 / THE NEXT CHAPTER</span>
+        <span>TO BE CONTINUED...</span>
+      </div>
+
+      <div class="future-heading">
+        <p class="eyebrow">OUR TWO-PERSON QUEST</p>
+        <h2>More memories<br><em>to unlock.</em></h2>
+      </div>
+
+      <div class="future-layout">
+        <div class="quest-panel">
+          <div class="quest-header">
+            <span>MISSION LOG</span>
+            <span id="progressText">0 / 8 COMPLETED</span>
+          </div>
+
+          <div class="quest-list">
+            <label class="quest-item"><input type="checkbox"><span>01</span><b>Watch the sunset together.</b><i>+</i></label>
+            <label class="quest-item"><input type="checkbox"><span>02</span><b>Try a new food spot.</b><i>+</i></label>
+            <label class="quest-item"><input type="checkbox"><span>03</span><b>Take photobooth pictures.</b><i>+</i></label>
+            <label class="quest-item"><input type="checkbox"><span>04</span><b>Make a playlist together.</b><i>+</i></label>
+            <label class="quest-item"><input type="checkbox"><span>05</span><b>Have a no-phone date.</b><i>+</i></label>
+            <label class="quest-item"><input type="checkbox"><span>06</span><b>Cook something together.</b><i>+</i></label>
+            <label class="quest-item"><input type="checkbox"><span>07</span><b>Visit somewhere new.</b><i>+</i></label>
+            <label class="quest-item"><input type="checkbox"><span>08</span><b>Write letters for the future.</b><i>+</i></label>
+          </div>
+
+          <div class="quest-progress"><span id="progressBar"></span></div>
+          <p class="quest-note">YOUR PROGRESS IS SAVED ON THIS BROWSER.</p>
+        </div>
+
+        <div class="date-machine">
+          <div class="machine-orbit">✳</div>
+          <span>RANDOM DATE GENERATOR</span>
+          <h3 id="dateIdea">Need an idea?</h3>
+          <p id="dateDescription">Let fate decide your next little adventure.</p>
+          <button id="randomDate">GENERATE DATE ↗</button>
+          <small>DATE IDEA NO. <b id="dateCount">001</b></small>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL LETTER -->
+    <section class="final-section">
+      <div class="final-decoration">02</div>
+      <p class="eyebrow">END OF VOLUME 002</p>
+      <h2>To be continued,<br><em>with you.</em></h2>
+      <p class="final-message">
+        Happy second monthsary, baby Chardy.<br>
+        Two months down. A lot more memories to make.
+      </p>
+      <div class="final-signature">with love, <span>Zy.</span></div>
+      <a href="#home" class="return-link">REVISIT OUR UNIVERSE ↑</a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>02:18 / THE ZY + CHARDY ARCHIVE</span>
+    <span>BUILT WITH LOVE, NOT PERFECTION.</span>
+    <span>DECEMBER 18, 2026 ✳</span>
+  </footer>
+</div>
+
+<!-- IMAGE VIEWER -->
+<div class="lightbox" id="lightbox">
+  <button id="closeLightbox" aria-label="Close">×</button>
+  <img id="lightboxImage" src="" alt="Memory">
+  <span>ONE OF OUR LITTLE MOMENTS.</span>
+</div>
+
+<!-- MESSAGE VIEWER -->
+<script src="script.js"></script>
+</body>
+</html>
